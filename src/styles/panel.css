@@ -1,0 +1,41 @@
+:host {
+  all: initial !important;
+  position: fixed !important;
+  inset: 0 0 0 auto !important;
+  width: min(380px, 100vw) !important;
+  z-index: 2147483647 !important;
+  display: block !important;
+}
+
+:host([hidden]) { display: none !important }
+
+main {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  font: 13px/1.5 system-ui, sans-serif;
+  text-align: left;
+  direction: ltr;
+  border-left: 1px solid var(--line);
+  box-shadow: -8px 0 32px #10143318;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+header, .site, nav, footer { padding: 10px 14px; border-bottom: 1px solid var(--line) }
+header { font-size: 15px }
+header button { font: 18px/1 system-ui }
+.site { border: 0; padding-top: 14px }
+.site [role=switch] { padding: 4px 10px; font-size: 12px }
+.site [aria-checked=false] { background: #5746cd; color: white; font-weight: 600 }
+.paused { background: var(--soft); color: var(--text); border-left: 3px solid var(--accent); padding: 8px 12px }
+.site + .paused { margin: 0 14px 10px }
+.navigation { margin-bottom: 10px }
+.navigation summary { padding-top: 0; color: var(--muted); font-weight: 500 }
+.primary { margin: 0 14px 6px; background: #5846ce; color: white; font-weight: 600; padding: 10px }
+nav button { flex: 1; font-weight: 600; background: transparent }
+section, .code { overflow: auto; flex: 1; min-height: 120px; padding: 14px }
+footer { border-top: 1px solid var(--line); overflow-wrap: anywhere }
+aside { padding: 10px 14px; overflow-wrap: anywhere; max-height: 140px; overflow: auto }

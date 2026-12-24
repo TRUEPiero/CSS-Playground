@@ -1,0 +1,30 @@
+.comparison { padding: 0 14px 6px; max-height: 42vh; overflow: auto; flex: none }
+.comparison summary { padding-top: 5px }
+.comparison .row { flex-wrap: wrap }
+.comparison button { user-select: none }
+.change-list { font: 12px/1.6 monospace; overflow-wrap: anywhere }
+.change-list > div { padding: 6px; border-top: 1px solid var(--line) }
+.comparison dialog {
+  width: 92vw;
+  max-height: 92vh;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.comparison dialog::backdrop { background: #101320aa }
+.comparison a { color: var(--accent) }
+.screens { position: relative; margin: 10px auto; cursor: ew-resize; touch-action: none; user-select: none; overflow: hidden; width: fit-content }
+.screens img { display: block; max-width: 100%; max-height: 70vh; pointer-events: none }
+.screens img + img { position: absolute; inset: 0 }
+.screens i { position: absolute; inset-block: 0; width: 2px; background: var(--accent) }
+.screens i::after {
+  content: '↔'; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  background: #5746cd; color: white; border: 2px solid white; border-radius: 50%;
+  font: bold 18px/32px system-ui; width: 32px; text-align: center; box-shadow: 0 2px 8px #1114;
+}
+.action-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin-block: 8px }
+.action-grid button { font-size: 12px }
+.categories { flex-wrap: wrap; margin-bottom: 8px; gap: 3px }
+.categories button { flex: 1; padding: 5px 3px; font-size: 12px }
+.explanation { min-height: 3em; margin: 6px 0 }

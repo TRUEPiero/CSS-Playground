@@ -1,0 +1,266 @@
+@import './workspace.css';
+@import './code-editor.css';
+
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#fff, #21212d);
+  --line: light-dark(#e2e4ef, #3a3b47);
+  --muted: light-dark(#59617b, #b2b4cb);
+  --page: light-dark(#f5f6fb, #171720);
+  --brand: light-dark(#5142c5, #c6beff);
+  background: var(--page);
+  font:
+    14px/1.5 system-ui,
+    sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2 {
+  margin: 0;
+}
+h1 {
+  font-size: 26px;
+  letter-spacing: -0.7px;
+}
+h2 {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 17px;
+}
+h4 {
+  letter-spacing: 1px;
+  font-size: 11px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+p,
+small {
+  color: var(--muted);
+  font-weight: 400;
+}
+small {
+  font-size: 12px;
+}
+hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin-block: 20px;
+}
+.shell {
+  display: grid;
+  grid-template-columns: 244px minmax(0, 1fr);
+  min-height: 100vh;
+}
+aside {
+  padding: 24px 16px;
+  background: var(--bg);
+  border-right: 1px solid var(--line);
+}
+aside h2 {
+  margin-bottom: 36px;
+}
+aside button,
+.menu button {
+  width: 100%;
+  text-align: left;
+}
+main {
+  padding: clamp(20px, 4vw, 72px);
+  max-width: 1600px;
+  width: 100%;
+  margin: auto;
+  align-self: start;
+  margin-top: 0;
+}
+header,
+.toolbar,
+.tools,
+nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+header {
+  justify-content: space-between;
+}
+.toolbar {
+  margin: 24px 0;
+}
+.presets {
+  margin: 0;
+}
+.presets button {
+  background: var(--page);
+}
+.toolbar input {
+  flex: 1;
+}
+button,
+input,
+textarea,
+select,
+summary {
+  font: inherit;
+  border-radius: 8px;
+  color: inherit;
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+button,
+summary {
+  cursor: pointer;
+  font-weight: 500;
+  border-color: transparent;
+}
+button:hover,
+summary:hover,
+.active {
+  color: var(--brand);
+  background: light-dark(#eeeaff, #373252);
+}
+button.primary {
+  background: #5846ca;
+  color: white;
+  padding-inline: 20px;
+}
+button.primary:hover {
+  background: #4936b5;
+}
+button:disabled {
+  opacity: 0.5;
+}
+button.title {
+  padding: 0;
+  font-size: 18px;
+  font-weight: 650;
+  text-align: left;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+  gap: 16px;
+}
+.grid.compact {
+  grid-template-columns: 1fr;
+}
+article {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+code {
+  color: var(--brand);
+}
+.tools {
+  gap: 3px;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+.tools button,
+summary {
+  padding: 6px 9px;
+  font-size: 13px;
+}
+details {
+  position: relative;
+}
+summary {
+  list-style: none;
+}
+.menu {
+  position: absolute;
+  z-index: 2;
+  bottom: 100%;
+  right: 0;
+  width: 180px;
+  padding: 5px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.danger {
+  color: light-dark(#af2041, #ff92a7);
+  overflow-wrap: anywhere;
+}
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: #0b0c1b66;
+  z-index: 5;
+  display: flex;
+  justify-content: flex-end;
+}
+.drawer {
+  width: min(660px, 100%);
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  gap: 16px;
+  overflow: auto;
+}
+.drawer nav {
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.drawer > header:last-child {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.form {
+  display: grid;
+  gap: 14px;
+}
+.form label {
+  display: grid;
+  gap: 5px;
+}
+.form label:has(input[type='checkbox']) {
+  display: block;
+}
+.form p {
+  margin: 0;
+}
+.versions article {
+  margin-top: 12px;
+}
+.versions input {
+  min-width: 0;
+}
+.code {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+.cm-editor {
+  font-size: 14px;
+}
+@media (max-width: 720px) {
+  .shell {
+    display: block;
+  }
+  aside {
+    padding: 12px;
+  }
+  aside h2 {
+    margin-bottom: 10px;
+  }
+  aside button {
+    width: auto;
+  }
+  aside h4,
+  aside hr,
+  aside p {
+    display: none;
+  }
+}

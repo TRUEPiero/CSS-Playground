@@ -1,0 +1,7 @@
+.empty { padding: 48px 20px; text-align: center }
+details { border-bottom: 1px solid var(--line); padding-bottom: 6px }
+summary { font-weight: 600; padding: 11px 0 6px }
+.field { margin: 6px 0 }
+.field label { width: 33%; font: 12px monospace; overflow-wrap: anywhere }
+.field input:not([type=color]) { flex: 1; width: 0; font: 12px monospace }
+.field button { padding: 4px; width: 24px; background: transparent }

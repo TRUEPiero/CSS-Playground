@@ -1,0 +1,19 @@
+.tools { padding: 8px; border: 1px solid var(--line); border-radius: 8px; margin-block: 6px }
+.tools label { display: flex; align-items: center; justify-content: space-between; gap: 5px }
+.tools input[type=range] { width: 52%; padding: 0 }
+.tools small { color: var(--muted) }
+.anchors, .segments, .grid-map { display: grid; gap: 3px; margin-block: 5px }
+.anchors { grid-template-columns: repeat(3, 1fr) }
+.segments { grid-template-columns: repeat(auto-fit, minmax(88px, 1fr)) }
+.segments button { padding: 5px 2px; font-size: 12px }
+.grid-map i { min-height: 12px; border-radius: 3px; background: var(--soft); border: 1px solid var(--accent) }
+.options { max-height: 210px; overflow-y: auto }
+.field label { overflow-wrap: anywhere }
+.tools .row { flex-wrap: wrap }
+.tools .row > input:not([type=color]) { flex: 1 }
+.tools input[type=number] { width: 65px }
+.sample { height: 46px; border-radius: 6px; margin-block: 10px }
+.shadow-sample { margin: 22px; background: var(--surface); height: 36px; border-radius: 6px }
+.shadow-stage { overflow: hidden; background: var(--bg) }
+.tools .stop { display: grid; grid-template-columns: auto 1fr auto auto; margin-block: 4px; gap: 5px }
+.tools .stop input[type=range] { width: 100% }

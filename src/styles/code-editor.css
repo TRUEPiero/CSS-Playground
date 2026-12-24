@@ -1,0 +1,7 @@
+.code { padding: 0 }
+.code .cm-editor { height: 100%; background: white; color: #242435; color-scheme: light }
+.code .cm-scroller { overflow: auto; font-size: 13px }
+
+@media (prefers-color-scheme: dark) {
+  .code .cm-editor { filter: invert(1) hue-rotate(180deg) }
+}

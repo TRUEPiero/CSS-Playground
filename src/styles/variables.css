@@ -1,0 +1,24 @@
+main {
+  color-scheme: light dark;
+  --bg: #fff;
+  --text: #22243a;
+  --muted: #65697e;
+  --line: #e2e4ee;
+  --surface: #f5f6fa;
+  --accent: #5542c5;
+  --soft: #edeaff;
+  --danger: #b12647;
+}
+
+@media (prefers-color-scheme: dark) {
+  main {
+    --bg: #1c1d26;
+    --text: #f0eff7;
+    --muted: #adb1c6;
+    --line: #373947;
+    --surface: #282a36;
+    --accent: #beb3ff;
+    --soft: #383152;
+    --danger: #ff93ac;
+  }
+}

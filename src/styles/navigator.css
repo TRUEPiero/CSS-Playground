@@ -1,0 +1,18 @@
+.navigator { margin-bottom: 12px }
+.navigator input { flex: 1 }
+select {
+  min-width: 0;
+  font: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 5px;
+  border-radius: 6px;
+}
+.controls, .crumbs { display: flex; flex-wrap: wrap; margin-top: 8px; gap: 3px }
+.controls button, .crumbs button { padding: 4px 6px; font-size: 12px }
+.crumbs button { background: transparent; color: var(--accent); overflow-wrap: anywhere }
+.crumbs button + button::before { content: '› '; color: var(--muted) }
+.matches { max-height: 180px; overflow: auto }
+.matches button { display: flex; width: 100%; margin-top: 3px; text-align: left; overflow-wrap: anywhere }
+.matches strong { flex: none; margin-left: auto }

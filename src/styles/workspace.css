@@ -1,0 +1,110 @@
+.workspace {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 160px;
+  min-width: 0;
+}
+.editor-tools {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 6px;
+  border-bottom: 1px solid var(--line);
+}
+.editor-tools details {
+  padding: 0;
+  border: 0;
+  position: relative;
+}
+.editor-tools summary {
+  padding: 5px;
+  cursor: pointer;
+}
+.editor-tools small {
+  margin-left: auto;
+}
+.editor-menu {
+  position: absolute;
+  z-index: 20;
+  top: 100%;
+  right: 0;
+  display: grid;
+  min-width: 165px;
+  background: var(--bg);
+  padding: 6px;
+  gap: 3px;
+  border: 1px solid var(--line);
+  box-shadow: 0 10px 24px #14162a24;
+  border-radius: 10px;
+}
+.editor-menu button {
+  text-align: left;
+}
+.workspace > p,
+.import-choice {
+  padding: 6px 12px;
+  max-height: 110px;
+  overflow: auto;
+}
+.versions form {
+  display: grid;
+  gap: 6px;
+  margin: 8px 0;
+}
+.versions small {
+  display: block;
+  margin-bottom: 6px;
+}
+.versions pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 260px;
+  overflow: auto;
+}
+.added {
+  background: #259d6733;
+}
+.removed {
+  background: #ee587633;
+  text-decoration: line-through;
+}
+.theme-bar {
+  display: flex;
+  gap: 6px;
+  padding: 0 14px 8px;
+}
+.theme-bar select {
+  flex: 1;
+  width: 0;
+}
+.theme-bar button {
+  font-size: 12px;
+}
+.version-panel {
+  margin: 0 14px;
+  max-height: 38vh;
+  overflow: auto;
+  flex: none;
+}
+.version-panel summary {
+  font-size: 12px;
+  padding: 4px 0;
+}
+.conditions .row > *,
+.token input:not([type='color']) {
+  flex: 1;
+  min-width: 0;
+}
+.token {
+  padding-block: 6px;
+  overflow-wrap: anywhere;
+}
+.token summary {
+  font-size: 11px;
+  color: var(--muted);
+}
+.workspace .code {
+  min-height: 0;
+}

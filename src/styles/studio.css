@@ -1,0 +1,115 @@
+main nav.row {
+  gap: 2px;
+  padding-inline: 8px;
+}
+main nav button {
+  flex: 1 1 auto;
+  padding: 7px 3px;
+  font-size: 12px;
+}
+.studio-tabs {
+  display: flex;
+  padding: 3px;
+  background: var(--surface);
+  border-radius: 9px;
+  gap: 3px;
+}
+.studio-tabs button {
+  flex: 1 1 auto;
+  font-size: 12px;
+  padding-inline: 3px;
+}
+.studio-tabs .active {
+  background: var(--bg);
+  box-shadow: 0 1px 5px #10101c16;
+  font-weight: 600;
+}
+.studio {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  padding-top: 16px;
+}
+.studio h3,
+.studio p {
+  margin: 0;
+}
+.studio small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+}
+.studio .drop {
+  border: 1px dashed var(--accent);
+  background: var(--soft);
+  padding: 16px;
+  overflow-wrap: anywhere;
+}
+.studio label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+.studio label :is(select, input:not([type='checkbox'])) {
+  margin-left: auto;
+  max-width: 62%;
+}
+.studio input[type='range'] {
+  padding: 0;
+  flex: 1;
+}
+.studio input[type='number'] {
+  width: 78px;
+}
+.studio fieldset {
+  display: grid;
+  gap: 10px;
+  border: 1px solid var(--line);
+  padding: 10px;
+  border-radius: 8px;
+  min-width: 0;
+}
+.studio .row {
+  flex-wrap: wrap;
+}
+.studio .row .wide {
+  flex: 1;
+}
+.studio textarea {
+  resize: vertical;
+  font: 12px/1.6 monospace;
+  padding: 10px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.sample-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.sample-row i {
+  width: 24px;
+  height: 24px;
+  border-radius: 5px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  flex: none;
+}
+.sample-row span,
+.sample-row button {
+  text-align: left;
+  font: 12px/1.5 monospace;
+  overflow-wrap: anywhere;
+  flex: 1;
+  min-width: 0;
+}
+.sample-row strong {
+  margin-left: auto;
+  flex: none;
+  font-weight: 500;
+  color: var(--muted);
+}

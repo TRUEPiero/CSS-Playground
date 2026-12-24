@@ -1,0 +1,19 @@
+.length { display: flex; align-items: center; flex: 1; min-width: 0; gap: 2px }
+.length input { width: 0; flex: 1; padding-inline: 4px }
+.length select { padding: 5px 1px; font-size: 11px; max-width: 54px }
+.grip { cursor: ew-resize; padding: 3px; touch-action: none; user-select: none }
+.model { position: relative; height: 202px; margin: 8px 0 }
+.model .layer { position: absolute; border: 1px dashed var(--muted); border-radius: 6px; pointer-events: none }
+.model small { margin-left: 5px; font-size: 10px }
+.model .margin { inset: 0; background: #eab35425 }
+.model .border { inset: 27px 12%; background: #ef914226 }
+.model .padding { inset: 54px 24%; background: #45b56f30 }
+.model button { padding: 2px; min-width: 24px; font: 11px/18px monospace; touch-action: none }
+.layer button { position: absolute; pointer-events: auto }
+.layer .top, .layer .bottom { left: 50%; transform: translateX(-50%); cursor: ns-resize }
+.layer .left, .layer .right { top: 50%; transform: translateY(-50%); cursor: ew-resize }
+.layer .top { top: 2px }
+.layer .bottom { bottom: 2px }
+.layer .left { left: 1px }
+.layer .right { right: 1px }
+.model .content { position: absolute; inset: 81px 34%; display: flex; align-items: center; justify-content: center; background: var(--soft) }

@@ -1,0 +1,4 @@
+article { padding: 12px 0; border-top: 1px solid var(--line) }
+article button { font-size: 12px }
+article .row { flex-wrap: wrap }
+.selector { text-align: left; flex: 1; font: 13px monospace; overflow-wrap: anywhere; margin-bottom: 6px }
